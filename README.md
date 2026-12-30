@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/736x/00/78/ad/0078ad132e45a7f2e5e79ce5c1381a58.jpg" width="600" />
+  <video src="https://github.com/user-attachments/assets/50a30b4b-659f-419a-acaf-47c65f737bd9" controls width="100%"></video>
 </p>
 
 ```
