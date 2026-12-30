@@ -1,5 +1,6 @@
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/50a30b4b-659f-419a-acaf-47c65f737bd9" autoplay loop muted playsinline width="100%"></video>
+  <img src="https://github.com/user-attachments/assets/bd14b00d-0a19-407a-8254-e504215c8892" />
+
 </p>
 
 ```
