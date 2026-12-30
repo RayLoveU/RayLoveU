@@ -1,6 +1,6 @@
 <!-- HEADER GIF -->
 <p align="center">
-  <img src="[url=https://gifs.alphacoders.com/gifs/view/171378][img]https://giffiles.alphacoders.com/171/thumb-171378.jpg[/img][/url]" width="600" />
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWR1MW5rams5ZTBodHZmanY2Y2hic2hrZXc4MGV2bG12b3QzYTZ3cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/s3nN39Z7zuaLqNIFmp/giphy.gif" width="600" />
 </p>
 
 ```
