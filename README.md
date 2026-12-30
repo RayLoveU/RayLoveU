@@ -34,7 +34,7 @@
 
 ## About Me
 -  I learn code just for fun
-
+-  16 yo
 ---
 
 ## Currently learning
