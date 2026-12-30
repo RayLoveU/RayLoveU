@@ -1,4 +1,3 @@
-<!-- HEADER GIF -->
 <p align="center">
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWR1MW5rams5ZTBodHZmanY2Y2hic2hrZXc4MGV2bG12b3QzYTZ3cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/s3nN39Z7zuaLqNIFmp/giphy.gif" width="600" />
 </p>
@@ -26,6 +25,11 @@
         \:|   |                  \::/    /                                     \::/    /         ~~                                               \::/    /                \::/____/        
          \|___|                   \/____/                                       \/____/                                                            \/____/                  ~~              
                                                                                                                                                                                             
+```
+<p align="center">
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWR1MW5rams5ZTBodHZmanY2Y2hic2hrZXc4MGV2bG12b3QzYTZ3cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/s3nN39Z7zuaLqNIFmp/giphy.gif" width="600" />
+</p>
+
 ```
 <h1 align="center">Hi, I'm Ray</h1>
 <h3 align="center">I love Tech</h3>
